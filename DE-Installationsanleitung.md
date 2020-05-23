@@ -10,5 +10,5 @@ Solange der Adapter nicht in den offiziellen ioBroker Repos verfügbar ist, muss
     https://github.com/ylabonte/ioBroker.procon-ip/  
     ![Dialog-Tab wechseln und URL einfügen][install-step4]
 
-[install-step2]: https://github.com/ylabonte/ioBroker.procon-ip/wiki/images/install-step2.jpg
-[install-step4]: https://github.com/ylabonte/ioBroker.procon-ip/wiki/images/install-step4.jpg
+[install-step2]: images/install-step2.jpg
+[install-step4]: images/install-step4.jpg

@@ -9,7 +9,8 @@ Basically the adapter adds datapoints related to the pool controller to ioBroker
 
 ![1-wire temperature sensores][temperatures]
 
-[cputemp-canister]: https://github.com/ylabonte/ioBroker.procon-ip/wiki/images/screenshot-canister-cputemp.jpg
-[electrodes]: https://github.com/ylabonte/ioBroker.procon-ip/wiki/images/screenshot-electrodes.jpg
-[relays]: https://github.com/ylabonte/ioBroker.procon-ip/wiki/images/screenshot-relays.jpg
-[temperatures]: https://github.com/ylabonte/ioBroker.procon-ip/wiki/images/screenshot-temperatures.jpg
+
+[cputemp-canister]: images/screenshot-canister-cputemp.jpg
+[electrodes]: images/screenshot-electrodes.jpg
+[relays]: images/screenshot-relays.jpg
+[temperatures]: images/screenshot-temperatures.jpg
