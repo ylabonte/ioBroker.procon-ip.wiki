@@ -1,4 +1,4 @@
-# Screenshots
+# ioBroker States
 Im Grunde erweitert der ProCon.IP Adapter die bestehende ioBroker Installation um Datenpunkte - sogenannte _States_ - der ProCon.IP Poolsteuerung. Diese States können `read-only` sein, also nur Werte zum Auslesen liefern oder aber `read/write` und damit schaltbar sein. Die States sind hierarchisch gruppiert. Um einen Eindruck zu vermitteln, wie das aussieht, hier ein paar Screenshots.
 
 ## Read/Write States in ioBroker
