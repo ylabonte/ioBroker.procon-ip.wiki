@@ -1,4 +1,3 @@
-# Screenshots
 Basically the adapter adds datapoints related to the pool controller to ioBroker. Just to give an impression on that datapoints or the adapter at all, here are some screenshots.
 
 ## Read/write states in ioBroker
